@@ -20,6 +20,7 @@
   "rules": {
     "add_requested": [],
     "baseline": null,
+    "param_sources": null,
     "requested": [
       "variable_allowed_regions"
     ],
