@@ -35,6 +35,7 @@
   "rules": {
     "add_requested": [],
     "baseline": null,
+    "param_sources": null,
     "requested": [
       "provisioner_remove_blocks"
     ],

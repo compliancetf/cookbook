@@ -1,4 +1,4 @@
-# terraform validate, Terraform 1.16.3, captured 2026-10-07
+# terraform validate, Terraform 1.17.0, captured 2026-12-15
 
 Error: Variables not allowed
 

@@ -27,6 +27,7 @@
   "rules": {
     "add_requested": [],
     "baseline": null,
+    "param_sources": null,
     "requested": [
       "lifecycle_ignore_tags"
     ],
